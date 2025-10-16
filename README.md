@@ -1,4 +1,4 @@
-readme_content = """# Stroke Prediction Project
+# Stroke Prediction Project
 
 ## Project Overview
 This project predicts the likelihood of stroke based on patient health data using machine learning algorithms.
